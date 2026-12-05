@@ -1361,6 +1361,16 @@
       }
     }
   </style>
+<style>
+.veylo-card { box-sizing:border-box; position:relative; display:flex; align-items:center; flex-wrap:wrap; gap:.8rem 1.15rem; width: min(72rem, calc(100% - 2rem)); margin:clamp(1rem,3vw,2rem) auto; padding:clamp(1rem,2.5vw,1.65rem); border:1px solid #3277ff; border-radius:1rem; background:#080e1d; color:#f4f8ff; text-align:left; font-family:inherit; }
+.veylo-card img { flex:none; width:3rem; height:3rem; object-fit:cover; border-radius:.65rem; }
+.veylo-card div { flex:1 1 12rem; }
+.veylo-card strong { display:block; font:inherit; font-size:clamp(1.1rem,2vw,1.45rem); font-weight:750; line-height:1.2; color:#f4f8ff; }
+.veylo-card p { margin:.3rem 0 0; font:inherit; font-size:.95rem; line-height:1.45; color:#c7d9ee; }
+.veylo-card a { font:inherit; font-weight:700; color:#8fd5ff; text-decoration:underline; text-underline-offset:.22em; padding:.65rem .2rem; }
+.veylo-card a:focus-visible { outline:2px solid #8fd5ff; outline-offset:3px; }
+</style>
+<script src="./veylo-promos.js" defer></script>
 </head>
 <body>
   <div class="bg-grid"></div>
@@ -1539,7 +1549,12 @@
   </section>
 
   <!-- ================= MEDIA VAULT ================= -->
-  <section id="media">
+  <aside class="veylo-card" aria-label="Veylo Esports">
+  <img src="https://teamveylo.com/assets/logo.jpg" width="48" height="48" alt="" loading="lazy" />
+  <div><strong>Veylo Esports</strong><p>Make the Next Play.</p></div>
+  <a data-veylo-link="website">Explore Veylo</a>
+</aside>
+<section id="media">
     <div class="container">
       <div class="section-header">
         <div>
@@ -1852,7 +1867,12 @@
   </section>
 
   <!-- ================= FOOTER ================= -->
-  <footer>
+  <aside class="veylo-card" aria-label="Play Fortnite or Rocket League?">
+  <img src="https://teamveylo.com/assets/logo.jpg" width="48" height="48" alt="" loading="lazy" />
+  <div><strong>Play Fortnite or Rocket League?</strong><p>Meet the Veylo players and creators.</p></div>
+  <a data-veylo-link="discord">Join the Veylo Discord</a>
+</aside>
+<footer>
     <div class="container">
       <div class="footer-grid">
         <div>
